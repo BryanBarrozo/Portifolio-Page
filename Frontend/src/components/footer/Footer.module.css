@@ -1,0 +1,47 @@
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 2rem 8rem;
+
+    background-color: #080f14;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.logo {
+    color: #dde3eb;
+
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.links {
+    display: flex;
+    gap: 2rem;
+}
+.links a {
+    text-decoration: none;
+
+    color: #bcc9cd;
+
+    transition: color 0.3s ease;
+}
+.links a:hover {
+    color: #4cd7f6;
+}
+
+@media (max-width: 768px) {
+    .footer {
+        flex-direction: column;
+
+        gap: 1.5rem;
+
+        padding: 2rem;
+    }
+
+    .links {
+        gap: 1.5rem;
+    }
+}

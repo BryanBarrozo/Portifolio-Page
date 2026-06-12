@@ -1,0 +1,42 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.iconContainer {
+    width: 80px;
+    height: 80px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 20px;
+
+    background-color: rgba(30, 41, 59, 0.4);
+
+    border: 1px solid rgba(255, 255, 255, 0.05);
+
+    transition: all 0.3s ease;
+}
+
+.card:hover .iconContainer {
+    border-color: #4cd7f6;
+    background-color: rgba(76, 215, 246, 0.1);
+
+    transform: translateY(-4px);
+}
+
+.icon {
+    font-size: 2.5rem;
+    color: #4cd7f6;
+}
+
+.name {
+    color: #dde3eb;
+
+    font-size: 0.95rem;
+    font-weight: 600;
+}
