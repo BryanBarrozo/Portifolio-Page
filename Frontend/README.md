@@ -1,3 +1,5 @@
+Backend e banco de dados
 
-Header:
--adicionar sidebar como responsividade para uma tela com menos width
+
+projectPage:
+-adicionar filtros funcionais 

@@ -13,7 +13,7 @@ function Footer() {
                     GitHub
                 </a>
                 <a 
-                href="https://www.linkedin.com/in/bryan-barrozo-4864bb410/" target='blank ' 
+                href="https://www.linkedin.com/in/bryanbarrozo/" target='blank ' 
                 rel="noopener">
                     LinkedIn
                 </a>

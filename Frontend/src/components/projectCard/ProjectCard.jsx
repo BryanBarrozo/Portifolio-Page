@@ -24,4 +24,4 @@ function ProjectCard({title, src, alt, description, technologies}) {
     )
 }
 
-export default ProjectCard
+export default ProjectCard;

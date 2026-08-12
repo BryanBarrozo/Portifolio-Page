@@ -20,7 +20,7 @@ function FeaturedProjects(){
                     </p>
                 </div>
 
-                <Link className={styles.archiveLink} to="/">
+                <Link className={styles.archiveLink} to="/projects">
                     View Archive
                 </Link>
             </div>
